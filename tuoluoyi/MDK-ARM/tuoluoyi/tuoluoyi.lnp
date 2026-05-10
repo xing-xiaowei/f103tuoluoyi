@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"tuoluoyi\startup_stm32f103xb.o"
+"tuoluoyi\font.o"
+"tuoluoyi\oled.o"
+"tuoluoyi\mpu6050.o"
+"tuoluoyi\game.o"
+"tuoluoyi\main.o"
+"tuoluoyi\gpio.o"
+"tuoluoyi\i2c.o"
+"tuoluoyi\stm32f1xx_it.o"
+"tuoluoyi\stm32f1xx_hal_msp.o"
+"tuoluoyi\stm32f1xx_hal_gpio_ex.o"
+"tuoluoyi\stm32f1xx_hal_i2c.o"
+"tuoluoyi\stm32f1xx_hal.o"
+"tuoluoyi\stm32f1xx_hal_rcc.o"
+"tuoluoyi\stm32f1xx_hal_rcc_ex.o"
+"tuoluoyi\stm32f1xx_hal_gpio.o"
+"tuoluoyi\stm32f1xx_hal_dma.o"
+"tuoluoyi\stm32f1xx_hal_cortex.o"
+"tuoluoyi\stm32f1xx_hal_pwr.o"
+"tuoluoyi\stm32f1xx_hal_flash.o"
+"tuoluoyi\stm32f1xx_hal_flash_ex.o"
+"tuoluoyi\stm32f1xx_hal_exti.o"
+"tuoluoyi\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "tuoluoyi\tuoluoyi.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "tuoluoyi.map" -o tuoluoyi\tuoluoyi.axf
